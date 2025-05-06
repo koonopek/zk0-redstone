@@ -1,0 +1,11 @@
+[package]
+name = "payload_verify"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+redstone-core = { path = "../../core/" }
+risc0-zkvm = { version = "^2.0.1", default-features = false, features = ['std'] }
+
